@@ -6,9 +6,46 @@
   "main": "main.js",
   "private": true,
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "dist": "electron-builder --mac"
   },
   "devDependencies": {
-    "electron": "^41.7.1"
+    "electron": "^41.7.1",
+    "electron-builder": "^26.18.0"
+  },
+  "author": "Asfar224",
+  "build": {
+    "appId": "com.asfar224.scrollwise",
+    "productName": "Scrollwise",
+    "files": [
+      "main.js",
+      "browser.js",
+      "sites.js",
+      "preload.js",
+      "renderer/**",
+      "icons/**"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "identity": "-",
+      "hardenedRuntime": false,
+      "extendInfo": {
+        "LSUIElement": true,
+        "NSAppleEventsUsageDescription": "Scrollwise reads which tab is open in your browser and closes it when your scroll limit is up."
+      }
+    },
+    "dmg": {
+      "artifactName": "Scrollwise-${version}-${arch}.dmg"
+    }
   }
 }

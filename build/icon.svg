@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7ea"/>
+      <stop offset="1" stop-color="#ffe3bd"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb35c"/>
+      <stop offset="1" stop-color="#f29a3e"/>
+    </linearGradient>
+  </defs>
+  <!-- macOS app icon shape: an 824px rounded square centred on the canvas -->
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#bg)"/>
+  <g transform="translate(512 548)">
+    <!-- ears -->
+    <path d="M-262 -70 L-236 -300 L-70 -196 Z" fill="url(#fur)" stroke="url(#fur)" stroke-width="36" stroke-linejoin="round"/>
+    <path d="M262 -70 L236 -300 L70 -196 Z" fill="url(#fur)" stroke="url(#fur)" stroke-width="36" stroke-linejoin="round"/>
+    <path d="M-214 -120 L-204 -236 L-122 -182 Z" fill="#f9b9a8" stroke="#f9b9a8" stroke-width="16" stroke-linejoin="round"/>
+    <path d="M214 -120 L204 -236 L122 -182 Z" fill="#f9b9a8" stroke="#f9b9a8" stroke-width="16" stroke-linejoin="round"/>
+    <!-- face -->
+    <ellipse cx="0" cy="0" rx="290" ry="238" fill="url(#fur)"/>
+    <ellipse cx="-104" cy="-6" rx="30" ry="50" fill="#2a1f17"/>
+    <ellipse cx="104" cy="-6" rx="30" ry="50" fill="#2a1f17"/>
+    <circle cx="-94" cy="-26" r="11" fill="#fff"/>
+    <circle cx="114" cy="-26" r="11" fill="#fff"/>
+    <path d="M-24 86 H24 L0 118 Z" fill="#e8798a" stroke="#e8798a" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+</svg>

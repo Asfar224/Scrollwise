@@ -6,7 +6,13 @@ Spend too long on Instagram, YouTube Shorts, TikTok, X, Reddit, or Facebook and 
 
 Built with Electron and plain JavaScript.
 
-## Run it
+## Install
+
+Download the latest `.dmg` from [Releases](https://github.com/Asfar224/Scrollwise/releases): `arm64` for Apple Silicon Macs (M1 and newer), `x64` for Intel Macs. Open it and drag Scrollwise into Applications.
+
+Scrollwise isn't signed with an Apple developer certificate, so the first time you open it macOS says it can't verify the app. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**. You only do this once.
+
+## Run from source
 
 ```bash
 npm install
@@ -15,6 +21,8 @@ npm install
 ```bash
 npm start
 ```
+
+`npm run dist` builds the `.dmg` files into `dist/`.
 
 A cat icon appears in the menu bar. macOS asks for two permissions. While you run it with `npm start`, the prompts name Electron or your terminal instead of Scrollwise.
 
