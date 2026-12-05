@@ -70,3 +70,7 @@ Works with Chrome, Brave, Edge, Vivaldi, Arc, Safari, and Firefox. Firefox needs
 - Escalating moods for repeat offences, and "five more minutes" bargaining
 - Per-site limits
 - Let the cat wander the desktop when you are behaving
+
+## License
+
+[MIT](LICENSE)

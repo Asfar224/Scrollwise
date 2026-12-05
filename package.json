@@ -14,6 +14,7 @@
     "electron-builder": "^26.18.0"
   },
   "author": "Asfar224",
+  "license": "MIT",
   "build": {
     "appId": "com.asfar224.scrollwise",
     "productName": "Scrollwise",
